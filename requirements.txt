@@ -1,0 +1,13 @@
+# Clip Trimmer Requirements
+# Python 3.7+ required
+
+# For visual version with OpenCV (NO AUDIO):
+opencv-python>=4.5.0
+Pillow>=9.0.0
+
+# For VLC version (FULL AUDIO/VIDEO):
+python-vlc>=3.0.0
+
+# External dependencies (must be installed separately):
+# - FFmpeg (download from https://ffmpeg.org/download.html)
+# - VLC Media Player (download from https://www.videolan.org/vlc/)
